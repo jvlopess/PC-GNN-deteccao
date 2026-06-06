@@ -1,0 +1,14 @@
+# Datasets and preprocessed artifacts (download/prepare locally — see README)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

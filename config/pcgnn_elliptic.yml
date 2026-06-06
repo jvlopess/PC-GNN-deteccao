@@ -1,0 +1,29 @@
+# config/pcgnn_elliptic.yml
+# Configuração do PC-GNN para o dataset Elliptic (Bitcoin fraud)
+#
+# Ajustes em relação ao YelpChi/Amazon:
+#   - data_name: elliptic
+#   - batch_size menor (dataset maior)
+#   - thres ajustado para dataset desbalanceado (~9% fraude)
+#   - lr e weight_decay próximos ao Amazon (dataset de tamanho similar)
+
+alpha: 2
+batch_size: 512
+cuda_id: '2'
+data_dir: ./data/
+data_name: elliptic
+emb_size: 64
+lr: 0.005
+model: PCGNN
+multi_relation: GNN
+no_cuda: True
+num_epochs: 51
+optimizer: adam
+rho: 0.5
+save_dir: ./pytorch_models/
+seed: 72
+test_ratio: 0.67
+thres: 0.5
+train_ratio: 0.4
+valid_epochs: 5
+weight_decay: 0.0005

@@ -1,0 +1,134 @@
+**************** MODEL CONFIGURATION ****************
+alpha                    -->   2
+batch_size               -->   512
+cuda_id                  -->   2
+data_dir                 -->   ./data/
+data_name                -->   elliptic
+emb_size                 -->   64
+lr                       -->   0.005
+model                    -->   PCGNN
+multi_relation           -->   GNN
+no_cuda                  -->   True
+num_epochs               -->   51
+optimizer                -->   adam
+rho                      -->   0.5
+save_dir                 -->   ./pytorch_models/
+seed                     -->   72
+test_ratio               -->   0.67
+thres                    -->   0.5
+train_ratio              -->   0.4
+valid_epochs             -->   5
+weight_decay             -->   0.0005
+**************** MODEL CONFIGURATION ****************
+Run on elliptic, postive/total num: 4545/46564, train num 18625,valid num 9219, test num 18720, test positive num 1827
+Classification threshold: 0.5
+Feature dimension: 165
+Model: PCGNN, multi-relation aggregator: GNN, emb_size: 64.
+Epoch: 0, loss: 0.49150580167770386, time: 2.281325101852417s
+Valid at epoch 0
+   GNN F1-binary-1: 0.3277	F1-binary-0: 0.9564	F1-macro: 0.6420	G-Mean: 0.4511	AUC: 0.8590
+   GNN TP: 184	TN: 8280	FN: 716	FP: 39
+Label1 F1: 0.5203	Accuracy: 0.8492	Recall: 0.5212	AUC: 0.4318	AP: 0.0809
+  Saving model ...
+Epoch: 1, loss: 0.4497014284133911, time: 2.3626492023468018s
+Epoch: 2, loss: 0.45653751492500305, time: 2.2320423126220703s
+Epoch: 3, loss: 0.4509601891040802, time: 2.3107686042785645s
+Epoch: 4, loss: 0.4490514099597931, time: 2.3429086208343506s
+Epoch: 5, loss: 0.4877012372016907, time: 2.2411317825317383s
+Valid at epoch 5
+   GNN F1-binary-1: 0.6739	F1-binary-0: 0.9597	F1-macro: 0.8168	G-Mean: 0.8476	AUC: 0.9190
+   GNN TP: 683	TN: 7875	FN: 217	FP: 444
+Label1 F1: 0.5034	Accuracy: 0.8857	Recall: 0.5187	AUC: 0.4449	AP: 0.0823
+  Saving model ...
+Epoch: 6, loss: 0.4765089154243469, time: 2.3840935230255127s
+Epoch: 7, loss: 0.42188555002212524, time: 2.373295783996582s
+Epoch: 8, loss: 0.4022400379180908, time: 2.3928027153015137s
+Epoch: 9, loss: 0.49099501967430115, time: 2.260999917984009s
+Epoch: 10, loss: 0.43076640367507935, time: 2.3430259227752686s
+Valid at epoch 10
+   GNN F1-binary-1: 0.7028	F1-binary-0: 0.9677	F1-macro: 0.8353	G-Mean: 0.8261	AUC: 0.9445
+   GNN TP: 635	TN: 8047	FN: 265	FP: 272
+Label1 F1: 0.5140	Accuracy: 0.8758	Recall: 0.5223	AUC: 0.4933	AP: 0.0877
+  Saving model ...
+Epoch: 11, loss: 0.43715032935142517, time: 2.3210904598236084s
+Epoch: 12, loss: 0.4309379458427429, time: 2.275559902191162s
+Epoch: 13, loss: 0.38338392972946167, time: 2.4210846424102783s
+Epoch: 14, loss: 0.39375075697898865, time: 2.3188772201538086s
+Epoch: 15, loss: 0.39279264211654663, time: 2.250943183898926s
+Valid at epoch 15
+   GNN F1-binary-1: 0.6438	F1-binary-0: 0.9469	F1-macro: 0.7954	G-Mean: 0.8839	AUC: 0.9352
+   GNN TP: 770	TN: 7597	FN: 130	FP: 722
+Label1 F1: 0.5092	Accuracy: 0.8840	Recall: 0.5215	AUC: 0.4903	AP: 0.0893
+Epoch: 16, loss: 0.44849923253059387, time: 2.25034761428833s
+Epoch: 17, loss: 0.42281749844551086, time: 2.3221898078918457s
+Epoch: 18, loss: 0.42778220772743225, time: 2.302562713623047s
+Epoch: 19, loss: 0.43073660135269165, time: 2.376206636428833s
+Epoch: 20, loss: 0.3917660713195801, time: 2.2891123294830322s
+Valid at epoch 20
+   GNN F1-binary-1: 0.7081	F1-binary-0: 0.9614	F1-macro: 0.8347	G-Mean: 0.8931	AUC: 0.9493
+   GNN TP: 763	TN: 7827	FN: 137	FP: 492
+Label1 F1: 0.5105	Accuracy: 0.8843	Recall: 0.5221	AUC: 0.4985	AP: 0.0919
+  Saving model ...
+Epoch: 21, loss: 0.4069148004055023, time: 2.206616163253784s
+Epoch: 22, loss: 0.40801405906677246, time: 2.3521623611450195s
+Epoch: 23, loss: 0.394768089056015, time: 2.3348588943481445s
+Epoch: 24, loss: 0.39458832144737244, time: 2.2858970165252686s
+Epoch: 25, loss: 0.40470924973487854, time: 2.3751490116119385s
+Valid at epoch 25
+   GNN F1-binary-1: 0.7494	F1-binary-0: 0.9686	F1-macro: 0.8590	G-Mean: 0.9033	AUC: 0.9580
+   GNN TP: 770	TN: 7934	FN: 130	FP: 385
+Label1 F1: 0.5096	Accuracy: 0.8848	Recall: 0.5218	AUC: 0.4953	AP: 0.0927
+  Saving model ...
+Epoch: 26, loss: 0.37833139300346375, time: 2.2996013164520264s
+Epoch: 27, loss: 0.3965621590614319, time: 2.2220840454101562s
+Epoch: 28, loss: 0.3802371919155121, time: 2.3695714473724365s
+Epoch: 29, loss: 0.35860857367515564, time: 2.2510502338409424s
+Epoch: 30, loss: 0.3888303339481354, time: 2.195089101791382s
+Valid at epoch 30
+   GNN F1-binary-1: 0.7313	F1-binary-0: 0.9650	F1-macro: 0.8481	G-Mean: 0.9038	AUC: 0.9549
+   GNN TP: 777	TN: 7871	FN: 123	FP: 448
+Label1 F1: 0.5047	Accuracy: 0.8874	Recall: 0.5199	AUC: 0.4891	AP: 0.0923
+Epoch: 31, loss: 0.36382293701171875, time: 2.2948482036590576s
+Epoch: 32, loss: 0.41689789295196533, time: 2.349130868911743s
+Epoch: 33, loss: 0.3969482183456421, time: 2.26647686958313s
+Epoch: 34, loss: 0.48388323187828064, time: 2.3123390674591064s
+Epoch: 35, loss: 0.43003103137016296, time: 2.267244338989258s
+Valid at epoch 35
+   GNN F1-binary-1: 0.6991	F1-binary-0: 0.9610	F1-macro: 0.8300	G-Mean: 0.8804	AUC: 0.9498
+   GNN TP: 740	TN: 7842	FN: 160	FP: 477
+Label1 F1: 0.5337	Accuracy: 0.8654	Recall: 0.5343	AUC: 0.6236	AP: 0.1215
+Epoch: 36, loss: 0.36720311641693115, time: 2.2967798709869385s
+Epoch: 37, loss: 0.44448190927505493, time: 2.1833479404449463s
+Epoch: 38, loss: 0.4029625654220581, time: 2.3342816829681396s
+Epoch: 39, loss: 0.40707024931907654, time: 2.238429546356201s
+Epoch: 40, loss: 0.3864337205886841, time: 2.2515101432800293s
+Valid at epoch 40
+   GNN F1-binary-1: 0.7703	F1-binary-0: 0.9724	F1-macro: 0.8713	G-Mean: 0.9030	AUC: 0.9575
+   GNN TP: 763	TN: 8001	FN: 137	FP: 318
+Label1 F1: 0.5083	Accuracy: 0.8685	Recall: 0.5166	AUC: 0.5402	AP: 0.0988
+Epoch: 41, loss: 0.3937551975250244, time: 2.33183217048645s
+Epoch: 42, loss: 0.3562643527984619, time: 2.286381721496582s
+Epoch: 43, loss: 0.37686866521835327, time: 2.2274603843688965s
+Epoch: 44, loss: 0.34827175736427307, time: 2.3852219581604004s
+Epoch: 45, loss: 0.4099840819835663, time: 2.249094009399414s
+Valid at epoch 45
+   GNN F1-binary-1: 0.7074	F1-binary-0: 0.9605	F1-macro: 0.8340	G-Mean: 0.8987	AUC: 0.9529
+   GNN TP: 775	TN: 7803	FN: 125	FP: 516
+Label1 F1: 0.5049	Accuracy: 0.8721	Recall: 0.5151	AUC: 0.5093	AP: 0.0928
+Epoch: 46, loss: 0.42005273699760437, time: 2.3001670837402344s
+Epoch: 47, loss: 0.40181997418403625, time: 2.3451340198516846s
+Epoch: 48, loss: 0.41331708431243896, time: 2.2170357704162598s
+Epoch: 49, loss: 0.4144590497016907, time: 2.264629364013672s
+Epoch: 50, loss: 0.44630366563796997, time: 2.3389384746551514s
+Valid at epoch 50
+   GNN F1-binary-1: 0.7630	F1-binary-0: 0.9712	F1-macro: 0.8671	G-Mean: 0.9019	AUC: 0.9553
+   GNN TP: 763	TN: 7982	FN: 137	FP: 337
+Label1 F1: 0.5020	Accuracy: 0.8731	Recall: 0.5134	AUC: 0.5126	AP: 0.0926
+Restore model from epoch 25
+Model path: ./pytorch_models/2026-06-06 17-26-13/elliptic_PCGNN.pkl
+   GNN F1-binary-1: 0.7480	F1-binary-0: 0.9680	F1-macro: 0.8580	G-Mean: 0.9067	AUC: 0.9588
+   GNN TP: 1578	TN: 16079	FN: 249	FP: 814
+Label1 F1: 0.4827	Accuracy: 0.8788	Recall: 0.4959	AUC: 0.5106	AP: 0.0927
+F1-Macro: 0.8580233638130825
+AUC: 0.9588291008109868
+G-Mean: 0.9066931868595427
